@@ -1,16 +1,15 @@
-
 <div class="organization-page">
 
   <div class="registration-container">
 
     <a routerLink="/register" class="back-link">
-      <i class="fa-solid fa-arrow-left"></i>
+      <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
       Back to registration
     </a>
 
     <div class="page-heading">
-      <span class="eyebrow">EC0CLEAN PARTNER REGISTRATION</span>
-      <h1>Register Your Organization</h1>
+      <span class="eyebrow">EcoClean partner registration</span>
+      <h1>Register your organization</h1>
       <p>
         Join EcoClean as a waste collection organization and
         help build a cleaner, greener community.
@@ -18,7 +17,9 @@
     </div>
 
     <div class="verification-notice">
-      <i class="fa-solid fa-shield-halved"></i>
+      <div class="notice-icon">
+        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+      </div>
       <div>
         <strong>Organization verification required</strong>
         <p>
@@ -31,7 +32,7 @@
     @if (submitted) {
       <div class="success-card">
         <div class="success-icon">
-          <i class="fa-solid fa-check"></i>
+          <i class="fa-solid fa-check" aria-hidden="true"></i>
         </div>
 
         <h2>Application submitted!</h2>
@@ -47,7 +48,7 @@
         </p>
 
         <a routerLink="/login" class="login-link">
-          Go to Login
+          Go to login
         </a>
       </div>
     } @else {
@@ -60,9 +61,9 @@
         <section class="form-section">
 
           <div class="section-heading">
-            <span class="section-number">01</span>
+            <span class="section-number" aria-hidden="true">1</span>
             <div>
-              <h2>Organization Information</h2>
+              <h2>Organization information</h2>
               <p>Enter your organization's official details.</p>
             </div>
           </div>
@@ -70,9 +71,10 @@
           <div class="form-grid">
 
             <div class="form-group full-width">
-              <label>Organization Name *</label>
+              <label for="organizationName">Organization name <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="organizationName"
                 name="organizationName"
                 [(ngModel)]="organizationName"
                 placeholder="Enter official organization name"
@@ -81,8 +83,9 @@
             </div>
 
             <div class="form-group">
-              <label>Organization Type *</label>
+              <label for="organizationType">Organization type <span class="required" aria-hidden="true">*</span></label>
               <select
+                id="organizationType"
                 name="organizationType"
                 [(ngModel)]="organizationType"
                 required>
@@ -98,9 +101,10 @@
             </div>
 
             <div class="form-group">
-              <label>Registration Number *</label>
+              <label for="registrationNumber">Registration number <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="registrationNumber"
                 name="registrationNumber"
                 [(ngModel)]="registrationNumber"
                 placeholder="Enter registration number"
@@ -108,9 +112,10 @@
             </div>
 
             <div class="form-group">
-              <label>Official Email *</label>
+              <label for="organizationEmail">Official email <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="email"
+                id="organizationEmail"
                 name="organizationEmail"
                 [(ngModel)]="organizationEmail"
                 placeholder="organization@example.com"
@@ -118,11 +123,11 @@
             </div>
 
             <div class="form-group">
-              <label>Official Phone Number *</label>
+              <label for="organizationPhone">Official phone number <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="tel"
+                id="organizationPhone"
                 name="organizationPhone"
-                [(ngModel)]="organizationPhone"
                 [(ngModel)]="organizationPhone"
                 placeholder="10-digit phone number"
                 pattern="[0-9]{10}"
@@ -131,9 +136,10 @@
             </div>
 
             <div class="form-group full-width">
-              <label>Website <span>(Optional)</span></label>
+              <label for="website">Website <span class="optional">(optional)</span></label>
               <input
                 type="url"
+                id="website"
                 name="website"
                 [(ngModel)]="website"
                 placeholder="https://www.example.com">
@@ -146,9 +152,9 @@
         <section class="form-section">
 
           <div class="section-heading">
-            <span class="section-number">02</span>
+            <span class="section-number" aria-hidden="true">2</span>
             <div>
-              <h2>Authorized Representative</h2>
+              <h2>Authorized representative</h2>
               <p>Details of the person responsible for this account.</p>
             </div>
           </div>
@@ -156,9 +162,10 @@
           <div class="form-grid">
 
             <div class="form-group">
-              <label>Full Name *</label>
+              <label for="representativeName">Full name <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="representativeName"
                 name="representativeName"
                 [(ngModel)]="representativeName"
                 placeholder="Representative's full name"
@@ -166,9 +173,10 @@
             </div>
 
             <div class="form-group">
-              <label>Designation *</label>
+              <label for="representativeDesignation">Designation <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="representativeDesignation"
                 name="representativeDesignation"
                 [(ngModel)]="representativeDesignation"
                 placeholder="e.g. Manager, Director"
@@ -176,9 +184,10 @@
             </div>
 
             <div class="form-group">
-              <label>Representative Email *</label>
+              <label for="representativeEmail">Representative email <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="email"
+                id="representativeEmail"
                 name="representativeEmail"
                 [(ngModel)]="representativeEmail"
                 placeholder="Enter email address"
@@ -186,9 +195,10 @@
             </div>
 
             <div class="form-group">
-              <label>Representative Phone *</label>
+              <label for="representativePhone">Representative phone <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="tel"
+                id="representativePhone"
                 name="representativePhone"
                 [(ngModel)]="representativePhone"
                 placeholder="10-digit phone number"
@@ -204,9 +214,9 @@
         <section class="form-section">
 
           <div class="section-heading">
-            <span class="section-number">03</span>
+            <span class="section-number" aria-hidden="true">3</span>
             <div>
-              <h2>Address & Service Area</h2>
+              <h2>Address &amp; service area</h2>
               <p>Where does your organization operate?</p>
             </div>
           </div>
@@ -214,20 +224,21 @@
           <div class="form-grid">
 
             <div class="form-group full-width">
-              <label>Registered Address *</label>
+              <label for="address">Registered address <span class="required" aria-hidden="true">*</span></label>
               <textarea
+                id="address"
                 name="address"
                 [(ngModel)]="address"
                 placeholder="Enter complete registered address"
                 rows="3"
-                required>
-              </textarea>
+                required></textarea>
             </div>
 
             <div class="form-group">
-              <label>City *</label>
+              <label for="city">City <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="city"
                 name="city"
                 [(ngModel)]="city"
                 placeholder="Enter city"
@@ -235,30 +246,35 @@
             </div>
 
             <div class="form-group">
-              <label>State *</label>
+              <label for="state">State <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="state"
                 name="state"
                 [(ngModel)]="state"
+                placeholder="Enter state"
                 required>
             </div>
 
             <div class="form-group">
-              <label>PIN Code *</label>
+              <label for="pincode">PIN code <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="pincode"
                 name="pincode"
                 [(ngModel)]="pincode"
                 placeholder="6-digit PIN code"
                 pattern="[0-9]{6}"
                 maxlength="6"
+                inputmode="numeric"
                 required>
             </div>
 
             <div class="form-group">
-              <label>Preferred Service Area *</label>
+              <label for="serviceArea">Preferred service area <span class="required" aria-hidden="true">*</span></label>
               <input
                 type="text"
+                id="serviceArea"
                 name="serviceArea"
                 [(ngModel)]="serviceArea"
                 placeholder="Areas or districts served"
@@ -272,9 +288,9 @@
         <section class="form-section">
 
           <div class="section-heading">
-            <span class="section-number">04</span>
+            <span class="section-number" aria-hidden="true">4</span>
             <div>
-              <h2>Operational Details</h2>
+              <h2>Operational details</h2>
               <p>Tell us about your collection operations.</p>
             </div>
           </div>
@@ -282,8 +298,9 @@
           <div class="form-grid">
 
             <div class="form-group">
-              <label>Number of Employees</label>
+              <label for="employeeCount">Number of employees</label>
               <select
+                id="employeeCount"
                 name="employeeCount"
                 [(ngModel)]="employeeCount">
                 <option value="">Select employee count</option>
@@ -296,8 +313,9 @@
             </div>
 
             <div class="form-group">
-              <label>Collection Vehicles</label>
+              <label for="vehicleCount">Collection vehicles</label>
               <select
+                id="vehicleCount"
                 name="vehicleCount"
                 [(ngModel)]="vehicleCount">
                 <option value="">Select vehicle count</option>
@@ -312,7 +330,7 @@
           </div>
 
           <div class="information-note">
-            <i class="fa-solid fa-circle-info"></i>
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
             <p>
               Employee and vehicle details are optional at this
               stage. Verified organizations can coordinate with
@@ -326,17 +344,19 @@
         <section class="form-section">
 
           <div class="section-heading">
-            <span class="section-number">05</span>
+            <span class="section-number" aria-hidden="true">5</span>
             <div>
-              <h2>Registration Document</h2>
+              <h2>Registration document</h2>
               <p>Upload a supporting document for verification.</p>
             </div>
           </div>
 
           <div class="upload-box">
-            <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+            <div class="upload-icon">
+              <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+            </div>
 
-            <h3>Upload Registration Certificate *</h3>
+            <h3>Upload registration certificate <span class="required" aria-hidden="true">*</span></h3>
 
             <p>
               Upload your organization registration certificate
@@ -344,8 +364,8 @@
             </p>
 
             <label class="upload-button">
-              <i class="fa-solid fa-paperclip"></i>
-              Choose Document
+              <i class="fa-solid fa-paperclip" aria-hidden="true"></i>
+              Choose document
 
               <input
                 type="file"
@@ -355,12 +375,12 @@
 
             @if (registrationDocumentName) {
               <div class="selected-file">
-                <i class="fa-solid fa-file-circle-check"></i>
+                <i class="fa-solid fa-file-circle-check" aria-hidden="true"></i>
                 <span>{{ registrationDocumentName }}</span>
               </div>
             }
 
-            <small>PDF, JPG or PNG · Maximum size 5 MB</small>
+            <small>PDF, JPG or PNG, up to 5 MB</small>
           </div>
 
         </section>
@@ -369,9 +389,9 @@
         <section class="form-section">
 
           <div class="section-heading">
-            <span class="section-number">06</span>
+            <span class="section-number" aria-hidden="true">6</span>
             <div>
-              <h2>Account Security</h2>
+              <h2>Account security</h2>
               <p>Create login credentials for your organization.</p>
             </div>
           </div>
@@ -379,42 +399,50 @@
           <div class="form-grid">
 
             <div class="form-group">
-              <label>Password *</label>
+              <label for="password">Password <span class="required" aria-hidden="true">*</span></label>
 
               <div class="password-wrapper">
                 <input
                   [type]="showPassword ? 'text' : 'password'"
+                  id="password"
                   name="password"
                   [(ngModel)]="password"
                   placeholder="Minimum 8 characters"
+                  autocomplete="new-password"
                   minlength="8"
                   required>
 
                 <button
                   type="button"
                   class="password-toggle"
+                  [attr.aria-pressed]="showPassword"
+                  [attr.aria-label]="showPassword ? 'Hide password' : 'Show password'"
                   (click)="showPassword = !showPassword">
-                  <i [class]="showPassword ? 'fa-solid fa-eye-slash' : 'fa-solid fa-eye'"></i>
+                  <i [class]="showPassword ? 'fa-solid fa-eye-slash' : 'fa-solid fa-eye'" aria-hidden="true"></i>
                 </button>
               </div>
             </div>
 
             <div class="form-group">
-              <label>Confirm Password *</label>
+              <label for="confirmPassword">Confirm password <span class="required" aria-hidden="true">*</span></label>
 
               <div class="password-wrapper">
                 <input
                   [type]="showConfirmPassword ? 'text' : 'password'"
+                  id="confirmPassword"
                   name="confirmPassword"
                   [(ngModel)]="confirmPassword"
                   placeholder="Re-enter password"
+                  autocomplete="new-password"
                   required>
 
                 <button
                   type="button"
                   class="password-toggle"
+                  [attr.aria-pressed]="showConfirmPassword"
+                  [attr.aria-label]="showConfirmPassword ? 'Hide password' : 'Show password'"
                   (click)="showConfirmPassword = !showConfirmPassword">
-                  <i [class]="showConfirmPassword ? 'fa-solid fa-eye-slash' : 'fa-solid fa-eye'"></i>
+                  <i [class]="showConfirmPassword ? 'fa-solid fa-eye-slash' : 'fa-solid fa-eye'" aria-hidden="true"></i>
                 </button>
               </div>
             </div>
@@ -439,8 +467,8 @@
         </div>
 
         @if (errorMessage) {
-          <div class="error-message">
-            <i class="fa-solid fa-circle-exclamation"></i>
+          <div class="error-message" role="alert">
+            <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
             {{ errorMessage }}
           </div>
         }
@@ -450,14 +478,14 @@
           class="submit-button"
           [disabled]="organizationForm.invalid">
 
-          Submit Organization Application
-          <i class="fa-solid fa-arrow-right"></i>
+          Submit organization application
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
 
         </button>
 
         <p class="login-prompt">
           Already registered?
-          <a routerLink="/login">Login to your account</a>
+          <a routerLink="/login">Log in to your account</a>
         </p>
 
       </form>
