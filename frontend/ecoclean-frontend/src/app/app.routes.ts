@@ -8,6 +8,7 @@ import { Register } from './pages/register/register';
 import { Citizen } from './pages/register/citizen/citizen';
 import { Collector } from './pages/register/collector/collector';
 import { Organization } from './pages/register/organization/organization';
+import { Dashboard } from './pages/admin/dashboard/dashboard';
 export const routes: Routes = [
     {path:'',component:Home},
     {path:'about',component:About},
@@ -17,8 +18,8 @@ export const routes: Routes = [
     {path:'register/citizen',component:Citizen},
     {path:'register/collector',component:Collector},
     { path: 'register/organization', component: Organization },
-
-    {path:'login',component:Login}
+    {path:'login',component:Login},
+    {path:'admin/dashboard',component:Dashboard}
     
     
 ];
